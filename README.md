@@ -1,18 +1,25 @@
 # إسماعيل عرابي
 
-مصدر موقعي الشخصي.
+مصدر موقعي الشخصي: https://ismailorabi.pages.dev
 
-- `v-01/`: أربع أفكار للواجهة، والعمل مستمر عليها
-- `site/`: هيكل الموقع بالعربية والإنجليزية، وأداة المواقع الفرعية
+- `v-04/`: النسخة المنشورة، بالعربية والإنجليزية
+- `v-01/` و`v-02/` و`v-03/`: النسخ السابقة كما هي، وفي كل مجلد ملف `التغييرات.txt`
+- `site/`: هيكل أقدم للموقع
 - `fonts/`: خط ثمانية مشفّرًا
+
+## البناء
+
+    export THMANYAH_FONT_KEY=...
+    node build.mjs
+
+الناتج في `dist/`. رقم النسخة المنشورة في السطر الثالث من `build.mjs`
+
+على Cloudflare Pages: كل دفع إلى `main` يُنشر، وكل فرع آخر يصير موقعًا فرعيًا مثل `example.ismailorabi.pages.dev`
 
 ## خط ثمانية
 
-ترخيصه لا يسمح بنشر ملف الخط، فهو هنا مشفّر (AES-256-GCM)، ومفتاحه في متغير البيئة `THMANYAH_FONT_KEY`. بدونه لا يعمل البناء.
+ترخيصه لا يسمح بنشر ملف الخط، فهو هنا مشفّر (AES-256-GCM)، ومفتاحه في متغير البيئة `THMANYAH_FONT_KEY`. بدونه لا يعمل البناء
 
-البناء محليًا:
+## مصادر
 
-    export THMANYAH_FONT_KEY=...
-    cd site && node build.mjs
-
-على Cloudflare Pages: أمر البناء `cd site && node build.mjs`، ومجلد الإخراج `site/dist`، والمفتاح في Settings ثم Variables and Secrets.
+صور الموز والليمون: Evan-Amos، ملك عام، Wikimedia Commons. المكتبة ثلاثية الأبعاد: three.js (MIT). خط STIX Two Text (OFL)
