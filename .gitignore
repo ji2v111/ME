@@ -5,3 +5,5 @@ node_modules/
 *.ttf
 font.bin
 hero-ideas.html
+v-02/preview.html
+!v-02/assets/stix.woff2
