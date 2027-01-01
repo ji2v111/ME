@@ -2,8 +2,8 @@
 
 مصدر موقعي الشخصي: https://ismailorabi.pages.dev
 
-- `v-08/`: النسخة المنشورة، بالإنجليزية على `/` ومعها `/ar/` و`/fr/` و`/zh/` و`/ru/` و`/es/`
-- `v-01/` إلى `v-07/`: النسخ السابقة كما هي، وفي كل مجلد ملف `التغييرات.txt`
+- `v-09/`: النسخة المنشورة، بالإنجليزية على `/` ومعها `/ar/` و`/fr/` و`/zh/` و`/ru/` و`/es/`
+- `v-01/` إلى `v-08/`: النسخ السابقة كما هي، وفي كل مجلد ملف `التغييرات.txt`
 - `site/`: هيكل أقدم للموقع
 - `fonts/`: خط ثمانية مشفّرًا
 
@@ -22,4 +22,4 @@
 
 ## مصادر
 
-صور الموز والليمون: Evan-Amos، ملك عام، Wikimedia Commons. المكتبة ثلاثية الأبعاد: three.js (MIT). خطوط STIX Two Text وCommissioner وNoto Sans SC (OFL). أيقونة اللغة: Lucide (ISC)
+صور الموز والليمون: Evan-Amos، ملك عام، Wikimedia Commons. المكتبة ثلاثية الأبعاد: three.js (MIT). خطوط STIX Two Text وCommissioner وNoto Sans SC (OFL). أيقونة اللغة: Lucide (ISC). أيقونتا GitHub وLinkedIn: Simple Icons (CC0)
